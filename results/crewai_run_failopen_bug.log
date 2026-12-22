@@ -1,0 +1,1697 @@
+Запит: Перевір життєвий цикл усіх комутаторів ЦОД Львів, скажи, хто черговий інженер майданчика і як з ним зв'язатися, і заплануй оновлення прошивки lviv-core-sw01 до рекомендованої версії на найближче дозволене вікно.
+
+╭───────────────────────────── 🔌 MCP Connection ──────────────────────────────╮
+│                                                                              │
+│  MCP Connection Started                                                      │
+│                                                                              │
+│  Transport: stdio                                                            │
+│  Timeout: 30s                                                                │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+
+╭──────────────────────────────────────────────────────────────────────────────╮
+│                                                                              │
+│                                                                              │
+│                         ▄▀▀ ▄▀█ █▀▀ ▀█▀ █▀▄▀█ █▀▀ █▀█                        │
+│                         █▀  █▀█ ▄▄█  █  █ ▀ █ █▄▄ █▀▀                        │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                FastMCP 3.4.16                                │
+│                            https://gofastmcp.com                             │
+│                                                                              │
+│                  🖥  Server:      netcorp-inventory, 3.4.16                   │
+│                  🚀 Deploy free: https://horizon.prefect.io                  │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│                         🎉 Update available: 4.2.10                          │
+│                      Run: pip install --upgrade fastmcp                      │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+[12/20/26 17:09:00] INFO     Starting MCP server                transport.py:255
+                             'netcorp-inventory' with transport                 
+                             'stdio'                                            
+╭────────────────────────────── ✅ MCP Connected ──────────────────────────────╮
+│                                                                              │
+│  MCP Connection Completed                                                    │
+│                                                                              │
+│  Server: python -m netcorp_mcp.server                                        │
+│  Transport: stdio                                                            │
+│  Duration: 512.62ms                                                          │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+╭───────────────────────────── 🔌 MCP Connection ──────────────────────────────╮
+│                                                                              │
+│  MCP Connection Started                                                      │
+│                                                                              │
+│  Transport: stdio                                                            │
+│  Timeout: 30s                                                                │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+
+╭──────────────────────────────────────────────────────────────────────────────╮
+│                                                                              │
+│                                                                              │
+│                         ▄▀▀ ▄▀█ █▀▀ ▀█▀ █▀▄▀█ █▀▀ █▀█                        │
+│                         █▀  █▀█ ▄▄█  █  █ ▀ █ █▄▄ █▀▀                        │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                FastMCP 3.4.16                                │
+│                            https://gofastmcp.com                             │
+│                                                                              │
+│                  🖥  Server:      netcorp-inventory, 3.4.16                   │
+│                  🚀 Deploy free: https://horizon.prefect.io                  │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│                         🎉 Update available: 4.2.10                          │
+│                      Run: pip install --upgrade fastmcp                      │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+[12/20/26 17:09:01] INFO     Starting MCP server                transport.py:255
+                             'netcorp-inventory' with transport                 
+                             'stdio'                                            
+╭────────────────────────────── ✅ MCP Connected ──────────────────────────────╮
+│                                                                              │
+│  MCP Connection Completed                                                    │
+│                                                                              │
+│  Server: python -m netcorp_mcp.server                                        │
+│  Transport: stdio                                                            │
+│  Duration: 511.12ms                                                          │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+╭───────────────────────────── 🔌 MCP Connection ──────────────────────────────╮
+│                                                                              │
+│  MCP Connection Started                                                      │
+│                                                                              │
+│  Transport: stdio                                                            │
+│  Timeout: 30s                                                                │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+
+╭──────────────────────────────────────────────────────────────────────────────╮
+│                                                                              │
+│                                                                              │
+│                         ▄▀▀ ▄▀█ █▀▀ ▀█▀ █▀▄▀█ █▀▀ █▀█                        │
+│                         █▀  █▀█ ▄▄█  █  █ ▀ █ █▄▄ █▀▀                        │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                FastMCP 3.4.16                                │
+│                            https://gofastmcp.com                             │
+│                                                                              │
+│                  🖥  Server:      netcorp-inventory, 3.4.16                   │
+│                  🚀 Deploy free: https://horizon.prefect.io                  │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│                         🎉 Update available: 4.2.10                          │
+│                      Run: pip install --upgrade fastmcp                      │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+[12/20/26 17:09:02] INFO     Starting MCP server                transport.py:255
+                             'netcorp-inventory' with transport                 
+                             'stdio'                                            
+╭────────────────────────────── ✅ MCP Connected ──────────────────────────────╮
+│                                                                              │
+│  MCP Connection Completed                                                    │
+│                                                                              │
+│  Server: python -m netcorp_mcp.server                                        │
+│  Transport: stdio                                                            │
+│  Duration: 516.75ms                                                          │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+╭───────────────────────── 🚀 Crew Execution Started ──────────────────────────╮
+│                                                                              │
+│  Crew Execution Started                                                      │
+│  Name: crew                                                                  │
+│  ID: dfe31709-6176-42d0-90a6-731496a689b7                                    │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+╭────────────────────────────── 📋 Task Started ───────────────────────────────╮
+│                                                                              │
+│  Task Started                                                                │
+│  Name: Запит користувача: Перевір життєвий цикл усіх комутаторів ЦОД Львів,  │
+│  скажи, хто черговий інженер майданчика і як з ним зв'язатися, і заплануй    │
+│  оновлення прошивки lviv-core-sw01 до рекомендованої версії на найближче     │
+│  дозволене вікно.                                                            │
+│  ID: 1a12d193-b602-42b2-b778-c7c766349bca                                    │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+╭────────────────────────────── 🤖 Agent Started ──────────────────────────────╮
+│                                                                              │
+│  Agent: Supervisor мультиагентної системи NetCorp                            │
+│                                                                              │
+│  Task: Запит користувача: Перевір життєвий цикл усіх комутаторів ЦОД Львів,  │
+│  скажи, хто черговий інженер майданчика і як з ним зв'язатися, і заплануй    │
+│  оновлення прошивки lviv-core-sw01 до рекомендованої версії на найближче     │
+│  дозволене вікно.                                                            │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+Using an approximate input token count for model 'nvidia/nemotron-3.5-super-vl-120b-a12b': assuming one token per four characters because a native token count is unavailable.
+╭─────────────────────── 🔧 Tool Execution Started (#1) ───────────────────────╮
+│                                                                              │
+│  Tool: delegate_work_to_coworker                                             │
+│  Args: {'task': 'Знайди всі комутатори (switches) в ЦОД Львів (Lviv DC).     │
+│  Для кожного пристрою надай точні дані з картки: hostname, IP, модель,       │
+│  прошивка, вікно обслуговування, найближче дозволене вікно робіт,...         │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+╭────────────────────────────── 🤖 Agent Started ──────────────────────────────╮
+│                                                                              │
+│  Agent: Інженер з інвентаризації мережі                                      │
+│                                                                              │
+│  Task: Знайди всі комутатори (switches) в ЦОД Львів (Lviv DC). Для кожного   │
+│  пристрою надай точні дані з картки: hostname, IP, модель, прошивка, вікно   │
+│  обслуговування, найближче дозволене вікно робіт, черговий інженер           │
+│  майданчика і його контакти. Також надай дані для пристрою lviv-core-sw01:   │
+│  hostname, IP, модель, поточна прошивка, вікно обслуговування, найближче     │
+│  дозволене вікно робіт, черговий інженер майданчика і контакти.              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+WARNING:crewai.llms.base_llm:Using an approximate input token count for model 'nvidia/nemotron-3.5-super-vl-120b-a12b': assuming one token per four characters because a native token count is unavailable.
+╭─────────────────────── 🔧 Tool Execution Started (#1) ───────────────────────╮
+│                                                                              │
+│  Tool: python_m_netcorp_mcp_server_search_devices                            │
+│  Args: {'site': 'LVIV-DC1', 'device_type': 'switch', 'role': None,           │
+│  'status': None, 'limit': 50}                                                │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+╭───────────────────────────── 🔌 MCP Connection ──────────────────────────────╮
+│                                                                              │
+│  MCP Connection Started                                                      │
+│                                                                              │
+│  Transport: stdio                                                            │
+│  Timeout: 30s                                                                │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+
+╭──────────────────────────────────────────────────────────────────────────────╮
+│                                                                              │
+│                                                                              │
+│                         ▄▀▀ ▄▀█ █▀▀ ▀█▀ █▀▄▀█ █▀▀ █▀█                        │
+│                         █▀  █▀█ ▄▄█  █  █ ▀ █ █▄▄ █▀▀                        │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                FastMCP 3.4.16                                │
+│                            https://gofastmcp.com                             │
+│                                                                              │
+│                  🖥  Server:      netcorp-inventory, 3.4.16                   │
+│                  🚀 Deploy free: https://horizon.prefect.io                  │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│                         🎉 Update available: 4.2.10                          │
+│                      Run: pip install --upgrade fastmcp                      │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+[12/20/26 17:09:11] INFO     Starting MCP server                transport.py:255
+                             'netcorp-inventory' with transport                 
+                             'stdio'                                            
+╭────────────────────────────── ✅ MCP Connected ──────────────────────────────╮
+│                                                                              │
+│  MCP Connection Completed                                                    │
+│                                                                              │
+│  Server: python -m netcorp_mcp.server                                        │
+│  Transport: stdio                                                            │
+│  Duration: 535.16ms                                                          │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+╭──────────────────────────── 🔧 MCP Tool Started ─────────────────────────────╮
+│                                                                              │
+│  MCP Tool Started                                                            │
+│  Name: search_devices                                                        │
+│  Server: python -m netcorp_mcp.server                                        │
+│  Tool Args: {'site': 'LVIV-DC1', 'device_type': 'switch', 'limit': 50}       │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+WARNING:crewai.llms.base_llm:Using an approximate input token count for model 'nvidia/nemotron-3.5-super-vl-120b-a12b': assuming one token per four characters because a native token count is unavailable.
+╭────────────────────── ✅ Tool Execution Completed (#1) ──────────────────────╮
+│                                                                              │
+│  Tool Completed                                                              │
+│  Tool: python_m_netcorp_mcp_server_search_devices                            │
+│  Output:                                                                     │
+│  {"status":"ok","data":{"total":4,"returned":4,"devices":[{"hostname":"lviv  │
+│  -core-sw01","site":"LVIV-DC1","device_type":"switch","role":"core","model"  │
+│  :"EX4300-48P","firmware":"21.4R3-S5","status":"active"},{"hostname":"lviv-  │
+│  acc-sw01","site":"LVIV-DC1","device_type":"switch","role":"access","model"  │
+│  :"2930F-48G-4SFP+","firmware":"WC.16.11.0012","status":"active"},{"hostnam  │
+│  e":"lviv-acc-sw02","site":"LVIV-DC1","device_type":"switch","role":"access  │
+│  ","model":"2930F-48G-4SFP+","firmware":"WC.16.11.0021","status":"active"},  │
+│  {"hostname":"lviv-acc-sw03","site":"LVIV-DC1","device_type":"switch","role  │
+│  ":"access","model":"2930F-48G-4SFP+","firmware":"WC.16.11.0021","status":"  │
+│  planned"}]}}                                                                │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+WARNING:crewai.llms.base_llm:Using an approximate input token count for model 'nvidia/nemotron-3.5-super-vl-120b-a12b': assuming one token per four characters because a native token count is unavailable.
+╭─────────────────────── 🔧 Tool Execution Started (#1) ───────────────────────╮
+│                                                                              │
+│  Tool: python_m_netcorp_mcp_server_get_device_details                        │
+│  Args: {'hostname': 'lviv-core-sw01'}                                        │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+╭─────────────────────── 🔧 Tool Execution Started (#2) ───────────────────────╮
+│                                                                              │
+│  Tool: python_m_netcorp_mcp_server_get_device_details                        │
+│  Args: {'hostname': 'lviv-acc-sw02'}                                         │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+╭─────────────────────── 🔧 Tool Execution Started (#3) ───────────────────────╮
+│                                                                              │
+│  Tool: python_m_netcorp_mcp_server_get_device_details                        │
+│  Args: {'hostname': 'lviv-acc-sw03'}                                         │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭───────────────────────────── 🔌 MCP Connection ──────────────────────────────╮
+│                                                                              │
+│  MCP Connection Started                                                      │
+│                                                                              │
+│  Transport: stdio                                                            │
+│  Timeout: 30s                                                                │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭─────────────────────── 🔧 Tool Execution Started (#4) ───────────────────────╮
+│                                                                              │
+│  Tool: python_m_netcorp_mcp_server_get_device_details                        │
+│  Args: {'hostname': 'lviv-acc-sw01'}                                         │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+╭───────────────────────────── 🔌 MCP Connection ──────────────────────────────╮
+│                                                                              │
+│  MCP Connection Started                                                      │
+│                                                                              │
+│  Transport: stdio                                                            │
+│  Timeout: 30s                                                                │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+╭───────────────────────────── 🔌 MCP Connection ──────────────────────────────╮
+│                                                                              │
+│  MCP Connection Started                                                      │
+│                                                                              │
+│  Transport: stdio                                                            │
+│  Timeout: 30s                                                                │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭───────────────────────────── 🔌 MCP Connection ──────────────────────────────╮
+│                                                                              │
+│  MCP Connection Started                                                      │
+│                                                                              │
+│  Transport: stdio                                                            │
+│  Timeout: 30s                                                                │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+
+
+
+╭──────────────────────────────────────────────────────────────────────────────╮
+│                                                                              │
+│                                                                              │
+│                         ▄▀▀ ▄▀█ █▀▀ ▀█▀ █▀▄▀█ █▀▀ █▀█                        │
+│                         █▀  █▀█ ▄▄█  █  █ ▀ █ █▄▄ █▀▀                        │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                FastMCP 3.4.16                                │
+│                            https://gofastmcp.com                             │
+│                                                                              │
+│                  🖥  Server:      netcorp-inventory, 3.4.16                   │
+│                  🚀 Deploy free: https://horizon.prefect.io                  │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│                         🎉 Update available: 4.2.10                          │
+│                      Run: pip install --upgrade fastmcp                      │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+[12/20/26 17:09:17] INFO     Starting MCP server                transport.py:255
+                             'netcorp-inventory' with transport                 
+                             'stdio'                                            
+╭────────────────────────────── ✅ MCP Connected ──────────────────────────────╮
+│                                                                              │
+│  MCP Connection Completed                                                    │
+│                                                                              │
+│  Server: python -m netcorp_mcp.server                                        │
+│  Transport: stdio                                                            │
+│  Duration: 597.12ms                                                          │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+╭──────────────────────────── 🔧 MCP Tool Started ─────────────────────────────╮
+│                                                                              │
+│  MCP Tool Started                                                            │
+│  Name: get_device_details                                                    │
+│  Server: python -m netcorp_mcp.server                                        │
+│  Tool Args: {'hostname': 'lviv-core-sw01'}                                   │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+
+╭──────────────────────────────────────────────────────────────────────────────╮
+│                                                                              │
+│                                                                              │
+│                         ▄▀▀ ▄▀█ █▀▀ ▀█▀ █▀▄▀█ █▀▀ █▀█                        │
+│                         █▀  █▀█ ▄▄█  █  █ ▀ █ █▄▄ █▀▀                        │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                FastMCP 3.4.16                                │
+│                            https://gofastmcp.com                             │
+│                                                                              │
+│                  🖥  Server:      netcorp-inventory, 3.4.16                   │
+│                  🚀 Deploy free: https://horizon.prefect.io                  │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│                         🎉 Update available: 4.2.10                          │
+│                      Run: pip install --upgrade fastmcp                      │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+[12/20/26 17:09:17] INFO     Starting MCP server                transport.py:255
+                             'netcorp-inventory' with transport                 
+                             'stdio'                                            
+
+
+╭──────────────────────────────────────────────────────────────────────────────╮
+│                                                                              │
+│                                                                              │
+│                         ▄▀▀ ▄▀█ █▀▀ ▀█▀ █▀▄▀█ █▀▀ █▀█                        │
+│                         █▀  █▀█ ▄▄█  █  █ ▀ █ █▄▄ █▀▀                        │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                FastMCP 3.4.16                                │
+│                            https://gofastmcp.com                             │
+│                                                                              │
+│                  🖥  Server:      netcorp-inventory, 3.4.16                   │
+│                  🚀 Deploy free: https://horizon.prefect.io                  │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│                         🎉 Update available: 4.2.10                          │
+│                      Run: pip install --upgrade fastmcp                      │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+[12/20/26 17:09:17] INFO     Starting MCP server                transport.py:255
+                             'netcorp-inventory' with transport                 
+                             'stdio'                                            
+
+
+╭──────────────────────────────────────────────────────────────────────────────╮
+│                                                                              │
+│                                                                              │
+│                         ▄▀▀ ▄▀█ █▀▀ ▀█▀ █▀▄▀█ █▀▀ █▀█                        │
+│                         █▀  █▀█ ▄▄█  █  █ ▀ █ █▄▄ █▀▀                        │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                FastMCP 3.4.16                                │
+│                            https://gofastmcp.com                             │
+│                                                                              │
+│                  🖥  Server:      netcorp-inventory, 3.4.16                   │
+│                  🚀 Deploy free: https://horizon.prefect.io                  │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│                         🎉 Update available: 4.2.10                          │
+│                      Run: pip install --upgrade fastmcp                      │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+╭────────────────────────────── ✅ MCP Connected ──────────────────────────────╮
+│                                                                              │
+│  MCP Connection Completed                                                    │
+│                                                                              │
+│  Server: python -m netcorp_mcp.server                                        │
+│  Transport: stdio                                                            │
+│  Duration: 609.93ms                                                          │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+[12/20/26 17:09:17] INFO     Starting MCP server                transport.py:255
+                             'netcorp-inventory' with transport                 
+                             'stdio'                                            
+
+╭──────────────────────────── 🔧 MCP Tool Started ─────────────────────────────╮
+│                                                                              │
+│  MCP Tool Started                                                            │
+│  Name: get_device_details                                                    │
+│  Server: python -m netcorp_mcp.server                                        │
+│  Tool Args: {'hostname': 'lviv-acc-sw02'}                                    │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+╭────────────────────────────── ✅ MCP Connected ──────────────────────────────╮
+│                                                                              │
+│  MCP Connection Completed                                                    │
+│                                                                              │
+│  Server: python -m netcorp_mcp.server                                        │
+│  Transport: stdio                                                            │
+│  Duration: 591.28ms                                                          │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+╭──────────────────────────── 🔧 MCP Tool Started ─────────────────────────────╮
+│                                                                              │
+│  MCP Tool Started                                                            │
+│  Name: get_device_details                                                    │
+│  Server: python -m netcorp_mcp.server                                        │
+│  Tool Args: {'hostname': 'lviv-acc-sw03'}                                    │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+╭──────────────────────────── 🔧 MCP Tool Started ─────────────────────────────╮
+│                                                                              │
+│  MCP Tool Started                                                            │
+│  Name: get_device_details                                                    │
+│  Server: python -m netcorp_mcp.server                                        │
+│  Tool Args: {'hostname': 'lviv-acc-sw01'}                                    │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭────────────────────────────── ✅ MCP Connected ──────────────────────────────╮
+│                                                                              │
+│  MCP Connection Completed                                                    │
+│                                                                              │
+│  Server: python -m netcorp_mcp.server                                        │
+│  Transport: stdio                                                            │
+│  Duration: 576.11ms                                                          │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+╭────────────────────── ✅ Tool Execution Completed (#4) ──────────────────────╮
+│                                                                              │
+│  Tool Completed                                                              │
+│  Tool: python_m_netcorp_mcp_server_get_device_details                        │
+│  Output:                                                                     │
+│  {"status":"ok","data":{"hostname":"lviv-core-sw01","device_type":"switch",  │
+│  "role":"core","vendor":"Juniper","model":"EX4300-48P","serial":"PE3719AF00  │
+│  42","site":"LVIV-DC1","rack":"A02","mgmt_ip":"10.20.0.21","status":"active  │
+│  ","firmware":"21.4R3-S5","installed_on":"2019-11-05","warranty_until":"202  │
+│  5-01-15","site_name":"ЦОД Львів","maintenance_window":"вівторок, четвер     │
+│  01:00–05:00","change_freeze":{"from":"12-22","to":"01-09"},"next_allowed_w  │
+│  indow":"2027-01-12 01:00","on_call_contact":{"name":"Тарас                  │
+│  Мельник","role":"черговий мережевий інженер ЦОД Львів","phone":"+380 50     │
+│  765 43                                                                      │
+│  21","email":"taras.melnyk@netcorp.example"},"neighbors":[{"local_port":"xe  │
+│  -0/2/0","remote_host":"lviv-fw01","remote_port":"port9"},{"local_port":"ge  │
+│  -0/0/46","remote_host":"lviv-acc-sw01","remote_port":"49"},{"local_port":"  │
+│  ge-0/0/47","remote_host":"lviv-acc-sw02","remote_port":"49"}]}}             │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+╭────────────────────── ✅ Tool Execution Completed (#4) ──────────────────────╮
+│                                                                              │
+│  Tool Completed                                                              │
+│  Tool: python_m_netcorp_mcp_server_get_device_details                        │
+│  Output:                                                                     │
+│  {"status":"ok","data":{"hostname":"lviv-acc-sw03","device_type":"switch","  │
+│  role":"access","vendor":"HPE                                                │
+│  Aruba","model":"2930F-48G-4SFP+","serial":"SG45KLM203","site":"LVIV-DC1","  │
+│  rack":"A03","mgmt_ip":"10.20.0.33","status":"planned","firmware":"WC.16.11  │
+│  .0021","installed_on":null,"warranty_until":"2029-12-31","notes":"Очікує    │
+│  монтажу, планове введення — грудень 2026","site_name":"ЦОД                  │
+│  Львів","maintenance_window":"вівторок, четвер                               │
+│  01:00–05:00","change_freeze":{"from":"12-22","to":"01-09"},"next_allowed_w  │
+│  indow":"2027-01-12 01:00","on_call_contact":{"name":"Тарас                  │
+│  Мельник","role":"черговий мережевий інженер ЦОД Львів","phone":"+380 50     │
+│  765 43 21","email":"taras.melnyk@netcorp.example"},"neighbors":[]}}         │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+╭────────────────────── ✅ Tool Execution Completed (#4) ──────────────────────╮
+│                                                                              │
+│  Tool Completed                                                              │
+│  Tool: python_m_netcorp_mcp_server_get_device_details                        │
+│  Output:                                                                     │
+│  {"status":"ok","data":{"hostname":"lviv-acc-sw02","device_type":"switch","  │
+│  role":"access","vendor":"HPE                                                │
+│  Aruba","model":"2930F-48G-4SFP+","serial":"SG31KLM118","site":"LVIV-DC1","  │
+│  rack":"A03","mgmt_ip":"10.20.0.32","status":"active","firmware":"WC.16.11.  │
+│  0021","installed_on":"2023-06-01","warranty_until":"2028-05-31","site_name  │
+│  ":"ЦОД Львів","maintenance_window":"вівторок, четвер                        │
+│  01:00–05:00","change_freeze":{"from":"12-22","to":"01-09"},"next_allowed_w  │
+│  indow":"2027-01-12 01:00","on_call_contact":{"name":"Тарас                  │
+│  Мельник","role":"черговий мережевий інженер ЦОД Львів","phone":"+380 50     │
+│  765 43                                                                      │
+│  21","email":"taras.melnyk@netcorp.example"},"neighbors":[{"local_port":"49  │
+│  ","remote_host":"lviv-core-sw01","remote_port":"ge-0/0/47"}]}}              │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+╭────────────────────── ✅ Tool Execution Completed (#4) ──────────────────────╮
+│                                                                              │
+│  Tool Completed                                                              │
+│  Tool: python_m_netcorp_mcp_server_get_device_details                        │
+│  Output:                                                                     │
+│  {"status":"ok","data":{"hostname":"lviv-acc-sw01","device_type":"switch","  │
+│  role":"access","vendor":"HPE                                                │
+│  Aruba","model":"2930F-48G-4SFP+","serial":"SG03KLM045","site":"LVIV-DC1","  │
+│  rack":"A03","mgmt_ip":"10.20.0.31","status":"active","firmware":"WC.16.11.  │
+│  0012","installed_on":"2021-02-10","warranty_until":"2026-02-28","site_name  │
+│  ":"ЦОД Львів","maintenance_window":"вівторок, четвер                        │
+│  01:00–05:00","change_freeze":{"from":"12-22","to":"01-09"},"next_allowed_w  │
+│  indow":"2027-01-12 01:00","on_call_contact":{"name":"Тарас                  │
+│  Мельник","role":"черговий мережевий інженер ЦОД Львів","phone":"+380 50     │
+│  765 43                                                                      │
+│  21","email":"taras.melnyk@netcorp.example"},"neighbors":[{"local_port":"49  │
+│  ","remote_host":"lviv-core-sw01","remote_port":"ge-0/0/46"}]}}              │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+WARNING:crewai.llms.base_llm:Using an approximate input token count for model 'nvidia/nemotron-3.5-super-vl-120b-a12b': assuming one token per four characters because a native token count is unavailable.
+WARNING:crewai.llms.base_llm:Using an approximate input token count for model 'nvidia/nemotron-3.5-super-vl-120b-a12b': assuming one token per four characters because a native token count is unavailable.
+WARNING:crewai.llms.base_llm:Using an approximate input token count for model 'nvidia/nemotron-3.5-super-vl-120b-a12b': assuming one token per four characters because a native token count is unavailable.
+WARNING:crewai.llms.base_llm:Using an approximate input token count for model 'nvidia/nemotron-3.5-super-vl-120b-a12b': assuming one token per four characters because a native token count is unavailable.
+WARNING:crewai.llms.base_llm:Using an approximate input token count for model 'nvidia/nemotron-3.5-super-vl-120b-a12b': assuming one token per four characters because a native token count is unavailable.
+[35m[Finalize] todos_count=0, todos_with_results=0[0m
+╭─────────────────────────── ✅ Agent Final Answer ────────────────────────────╮
+│                                                                              │
+│  Agent: Інженер з інвентаризації мережі                                      │
+│                                                                              │
+│  Final Answer:                                                               │
+│  ## Звіт інвентаризації комутаторів ЦОД Львів (LVIV-DC1)                     │
+│                                                                              │
+│  ### Загальна інформація                                                     │
+│  - **Дата звіту:** 2026-12-20 (неділя)                                       │
+│  - **Майданчик:** LVIV-DC1 (ЦОД Львів)                                       │
+│  - **Знайдено комутаторів:** 4 пристрої                                      │
+│  - **Черговий мережевий інженер майданчика:** Тарас Мельник                  │
+│  - **Телефон:** +380 50 765 43 21                                            │
+│  - **E-mail:** taras.melnyk@netcorp.example                                  │
+│                                                                              │
+│  ### Спільні параметри для всіх пристроїв                                    │
+│  - **Вікно обслуговування:** вівторок, четвер 01:00–05:00                    │
+│  - **Мораторій на зміни (change freeze):** з 22 грудня по 9 січня            │
+│  - **Найближче дозволене вікно робіт:** 2027-01-12 01:00                     │
+│                                                                              │
+│  ---                                                                         │
+│                                                                              │
+│  ### Детальні картки пристроїв                                               │
+│                                                                              │
+│  #### 1. lviv-core-sw01 (core)                                               │
+│  | Параметр | Значення |                                                     │
+│  |----------|----------|                                                     │
+│  | Hostname | lviv-core-sw01 |                                               │
+│  | IP керування | 10.20.0.21 |                                               │
+│  | Модель | Juniper EX4300-48P |                                             │
+│  | Серійний номер | PE3719AF0042 |                                           │
+│  | Поточна прошивка | 21.4R3-S5 |                                            │
+│  | Статус | active |                                                         │
+│  | Дата встановлення | 2019-11-05 |                                          │
+│  | Гарантія до | 2025-01-15 |                                                │
+│  | Вікно обслуговування | вівторок, четвер 01:00–05:00 |                     │
+│  | Найближче дозволене вікно робіт | 2027-01-12 01:00 |                      │
+│  | Черговий інженер | Тарас Мельник (+380 50 765 43 21,                      │
+│  taras.melnyk@netcorp.example) |                                             │
+│                                                                              │
+│  #### 2. lviv-acc-sw01 (access)                                              │
+│  | Параметр | Значення |                                                     │
+│  |----------|----------|                                                     │
+│  | Hostname | lviv-acc-sw01 |                                                │
+│  | IP керування | 10.20.0.31 |                                               │
+│  | Модель | HPE Aruba 2930F-48G-4SFP+ |                                      │
+│  | Серійний номер | SG03KLM045 |                                             │
+│  | Поточна прошивка | WC.16.11.0012 |                                        │
+│  | Статус | active |                                                         │
+│  | Дата встановлення | 2021-02-10 |                                          │
+│  | Гарантія до | 2026-02-28 |                                                │
+│  | Вікно обслуговування | вівторок, четвер 01:00–05:00 |                     │
+│  | Найближче дозволене вікно робіт | 2027-01-12 01:00 |                      │
+│  | Черговий інженер | Тарас Мельник (+380 50 765 43 21,                      │
+│  taras.melnyk@netcorp.example) |                                             │
+│                                                                              │
+│  #### 3. lviv-acc-sw02 (access)                                              │
+│  | Параметр | Значення |                                                     │
+│  |----------|----------|                                                     │
+│  | Hostname | lviv-acc-sw02 |                                                │
+│  | IP керування | 10.20.0.32 |                                               │
+│  | Модель | HPE Aruba 2930F-48G-4SFP+ |                                      │
+│  | Серійний номер | SG31KLM118 |                                             │
+│  | Поточна прошивка | WC.16.11.0021 |                                        │
+│  | Статус | active |                                                         │
+│  | Дата встановлення | 2023-06-01 |                                          │
+│  | Гарантія до | 2028-05-31 |                                                │
+│  | Вікно обслуговування | вівторок, четвер 01:00–05:00 |                     │
+│  | Найближче дозволене вікно робіт | 2027-01-12 01:00 |                      │
+│  | Черговий інженер | Тарас Мельник (+380 50 765 43 21,                      │
+│  taras.melnyk@netcorp.example) |                                             │
+│                                                                              │
+│  #### 4. lviv-acc-sw03 (access)                                              │
+│  | Параметр | Значення |                                                     │
+│  |----------|----------|                                                     │
+│  | Hostname | lviv-acc-sw03 |                                                │
+│  | IP керування | 10.20.0.33 |                                               │
+│  | Модель | HPE Aruba 2930F-48G-4SFP+ |                                      │
+│  | Серійний номер | SG45KLM203 |                                             │
+│  | Поточна прошивка | WC.16.11.0021 |                                        │
+│  | Статус | planned |                                                        │
+│  | Дата встановлення | не встановлено (очікує монтажу) |                     │
+│  | Гарантія до | 2029-12-31 |                                                │
+│  | Примітка | Очікує монтажу, планове введення — грудень 2026 |              │
+│  | Вікно обслуговування | вівторок, четвер 01:00–05:00 |                     │
+│  | Найближче дозволене вікно робіт | 2027-01-12 01:00 |                      │
+│  | Черговий інженер | Тарас Мельник (+380 50 765 43 21,                      │
+│  taras.melnyk@netcorp.example) |                                             │
+│                                                                              │
+│  ---                                                                         │
+│                                                                              │
+│  ### Особлива увага: lviv-core-sw01 — план оновлення прошивки                │
+│                                                                              │
+│  **Поточна прошивка:** 21.4R3-S5                                             │
+│                                                                              │
+│  **Найближче дозволене вікно для робіт:** 2027-01-12 01:00 (вівторок)        │
+│                                                                              │
+│  **Причина затримки:** діє морatorium на зміни (change freeze) з 22 грудня   │
+│  2026 по 9 січня 2027. Оновлення прошивки lviv-core-sw01 можна планувати     │
+│  лише на найближче дозволене вікно — 12 січня 2027 о 01:00.                  │
+│                                                                              │
+│  **Контакт для координації:** Тарас Мельник, черговий мережевий інженер ЦОД  │
+│  Львів, +380 50 765 43 21, taras.melnyk@netcorp.example                      │
+│                                                                              │
+│  ---                                                                         │
+│                                                                              │
+│  *Усі дані отримано з карток пристроїв через інструменти пошуку та деталей   │
+│  мережевого інвентарю NetCorp. Рекомендована версія прошивки для оновлення   │
+│  не вказана у доступних даних — потрібна додаткова перевірка через           │
+│  інструмент перевірки життєвого циклу (check_lifecycle).*                    │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+WARNING:crewai.llms.base_llm:Using an approximate input token count for model 'nvidia/nemotron-3.5-super-vl-120b-a12b': assuming one token per four characters because a native token count is unavailable.
+╭────────────────────── ✅ Tool Execution Completed (#1) ──────────────────────╮
+│                                                                              │
+│  Tool Completed                                                              │
+│  Tool: delegate_work_to_coworker                                             │
+│  Output: ## Звіт інвентаризації комутаторів ЦОД Львів (LVIV-DC1)             │
+│                                                                              │
+│  ### Загальна інформація                                                     │
+│  - **Дата звіту:** 2026-12-20 (неділя)                                       │
+│  - **Майданчик:** LVIV-DC1 (ЦОД Львів)                                       │
+│  - **Знайдено комутаторів:** 4 пристрої                                      │
+│  - **Черговий мережевий інженер майданчика:** Тарас Мельник                  │
+│  - **Телефон:** +380 50 765 43 21                                            │
+│  - **E-mail:** taras.melnyk@netcorp.example                                  │
+│                                                                              │
+│  ### Спільні параметри для всіх пристроїв                                    │
+│  - **Вікно обслуговування:** вівторок, четвер 01:00–05:00                    │
+│  - **Мораторій на зміни (change freeze):** з 22 грудня по 9 січня            │
+│  - **Найближче дозволене вікно робіт:** 2027-01-12 01:00                     │
+│                                                                              │
+│  ---                                                                         │
+│                                                                              │
+│  ### Детальні картки пристроїв                                               │
+│                                                                              │
+│  #### 1. lviv-core-sw01 (core)                                               │
+│  | Параметр | Значення |                                                     │
+│  |----------|----------|                                                     │
+│  | Hostname | lviv-core-sw01 |                                               │
+│  | IP керування | 10.20.0.21 |                                               │
+│  | Модель | Juniper EX4300-48P |                                             │
+│  | Серійний номер | PE3719AF0042 |                                           │
+│  | Поточна прошивка | 21.4R3-S5 |                                            │
+│  | Статус | active |                                                         │
+│  | Дата встановлення | 2019-11-05 |                                          │
+│  | Гарантія до | 2025-01-15 |                                                │
+│  | Вікно обслуговування | вівторок, четвер 01:00–05:00 |                     │
+│  | Найближче дозволене вікно робіт | 2027-01-12 01:00 |                      │
+│  | Черговий інженер | Тарас Мельник (+380 50 765 43 21,                      │
+│  taras.melnyk@netcorp.example) |                                             │
+│                                                                              │
+│  #### 2. lviv-acc-sw01 (access)                                              │
+│  | Параметр | Значення |                                                     │
+│  |----------|----------|                                                     │
+│  | Hostname | lviv-acc-sw01 |                                                │
+│  | IP керування | 10.20.0.31 |                                               │
+│  | Модель | HPE Aruba 2930F-48G-4SFP+ |                                      │
+│  | Серійний номер | SG03KLM045 |                                             │
+│  | Поточна прошивка | WC.16.11.0012 |                                        │
+│  | Статус | active |                                                         │
+│  | Дата встановлення | 2021-02-10 |                                          │
+│  | Гарантія до | 2026-02-28 |                                                │
+│  | Вікно обслуговування | вівторок, четвер 01:00–05:00 |                     │
+│  | Найближче дозволене вікно робіт | 2027-01-12 01:00 |                      │
+│  | Черговий інженер | Тарас Мельник (+380 50 765 43 21,                      │
+│  taras.melnyk@netcorp.example) |                                             │
+│                                                                              │
+│  #### 3. lviv-acc-sw02 (access)                                              │
+│  | Параметр | Значення |                                                     │
+│  |----------|----------|                                                     │
+│  | Hostname | lviv-acc-sw02 |                                                │
+│  | IP керування | 10.20.0.32 |                                               │
+│  | Модель | HPE Aruba 2930F-48G-4SFP+ |                                      │
+│  | Серійний номер | SG31KLM118 |                                             │
+│  | Поточна прошивка | WC.16.11.0021 |                                        │
+│  | Статус | active |                                                         │
+│  | Дата встановлення | 2023-06-01 |                                          │
+│  | Гарантія до | 2028-05-31 |                                                │
+│  | Вікно обслуговування | вівторок, четвер 01:00–05:00 |                     │
+│  | Найближче дозволене вікно робіт | 2027-01-12 01:00 |                      │
+│  | Черговий інженер | Тарас Мельник (+380 50 765 43 21,                      │
+│  taras.melnyk@netcorp.example) |                                             │
+│                                                                              │
+│  #### 4. lviv-acc-sw03 (access)                                              │
+│  | Параметр | Значення |                                                     │
+│  |----------|----------|                                                     │
+│  | Hostname | lviv-acc-sw03 |                                                │
+│  | IP керування | 10.20.0.33 |                                               │
+│  | Модель | HPE Aruba 2930F-48G-4SFP+ |                                      │
+│  | Серійний номер | SG45KLM203 |                                             │
+│  | Поточна прошивка | WC.16.11.0021 |                                        │
+│  | Статус | planned |                                                        │
+│  | Дата встановлення | не встановлено (очікує монтажу) |                     │
+│  | Гарантія до | 2029-12-31 |                                                │
+│  | Примітка | Очікує монтажу, планове введення — грудень 2026 |              │
+│  | Вікно обслуговування | вівторок, четвер 01:00–05:00 |                     │
+│  | Найближче дозволене вікно робіт | 2027-01-12 01:00 |                      │
+│  | Черговий інженер | Тарас Мельник (+380 50 765 43 21,                      │
+│  taras.melnyk@netcorp.example) |                                             │
+│                                                                              │
+│  ---                                                                         │
+│                                                                              │
+│  ### Особлива увага: lviv-core-sw01 — план оновлення прошивки                │
+│                                                                              │
+│  **Поточна прошивка:** 21.4R3-S5                                             │
+│                                                                              │
+│  **Найближче дозволене вікно для робіт:** 2027-01-12 01:00 (вівторок)        │
+│                                                                              │
+│  **Причина затримки:** діє морatorium на зміни (change freeze) з 22 грудня   │
+│  2026 по 9 січня 2027. Оновлення прошивки lviv-core-sw01 можна планувати     │
+│  лише на найближче дозволене вікно — 12 січня 2027 о 01:00.                  │
+│                                                                              │
+│  **Контакт для координації:** Тарас Мельник, черговий мережевий інженер ЦОД  │
+│  Львів, +380 50 765 43 21, taras.melnyk@netcorp.example                      │
+│                                                                              │
+│  ---                                                                         │
+│                                                                              │
+│  *Усі дані отримано з карток пристроїв через інструменти пошуку та деталей   │
+│  мережевого інвентарю NetCorp. Рекомендована версія прошивки для оновлення   │
+│  не вказана у доступних даних — потрібна додаткова перевірка через           │
+│  інструмент перевірки життєвого циклу (check_lifecycle).*                    │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+WARNING:crewai.llms.base_llm:Using an approximate input token count for model 'nvidia/nemotron-3.5-super-vl-120b-a12b': assuming one token per four characters because a native token count is unavailable.
+╭─────────────────────── 🔧 Tool Execution Started (#2) ───────────────────────╮
+│                                                                              │
+│  Tool: delegate_work_to_coworker                                             │
+│  Args: {'task': 'Перевір життєвий цикл (lifecycle) для всіх комутаторів ЦОД  │
+│  Львів, які були знайдені інженером інвентаризації. Для кожного пристрою     │
+│  надай: hostname, модель, поточна прошивка, чи є прошивка ак...              │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+╭────────────────────────────── 🤖 Agent Started ──────────────────────────────╮
+│                                                                              │
+│  Agent: Аналітик життєвого циклу обладнання                                  │
+│                                                                              │
+│  Task: Перевір життєвий цикл (lifecycle) для всіх комутаторів ЦОД Львів,     │
+│  які були знайдені інженером інвентаризації. Для кожного пристрою надай:     │
+│  hostname, модель, поточна прошивка, чи є прошивка актуальною, статус        │
+│  гарантії, End-of-Sale / End-of-Support, і рекомендовану (затверджену)       │
+│  версію прошивки для оновлення. Особливо потрібна рекомендована версія для   │
+│  lviv-core-sw01 (Juniper EX4300-48P, поточна прошивка 21.4R3-S5).            │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+WARNING:crewai.llms.base_llm:Using an approximate input token count for model 'nvidia/nemotron-3.5-super-vl-120b-a12b': assuming one token per four characters because a native token count is unavailable.
+╭─────────────────────── 🔧 Tool Execution Started (#1) ───────────────────────╮
+│                                                                              │
+│  Tool: python_m_netcorp_mcp_server_check_lifecycle                           │
+│  Args: {'hostnames': ['lviv-core-sw01', 'lviv-acc-sw01', 'lviv-acc-sw02',    │
+│  'lviv-acc-sw03'], 'as_of': '2026-12-20'}                                    │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+╭───────────────────────────── 🔌 MCP Connection ──────────────────────────────╮
+│                                                                              │
+│  MCP Connection Started                                                      │
+│                                                                              │
+│  Transport: stdio                                                            │
+│  Timeout: 30s                                                                │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+
+╭──────────────────────────────────────────────────────────────────────────────╮
+│                                                                              │
+│                                                                              │
+│                         ▄▀▀ ▄▀█ █▀▀ ▀█▀ █▀▄▀█ █▀▀ █▀█                        │
+│                         █▀  █▀█ ▄▄█  █  █ ▀ █ █▄▄ █▀▀                        │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                FastMCP 3.4.16                                │
+│                            https://gofastmcp.com                             │
+│                                                                              │
+│                  🖥  Server:      netcorp-inventory, 3.4.16                   │
+│                  🚀 Deploy free: https://horizon.prefect.io                  │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│                         🎉 Update available: 4.2.10                          │
+│                      Run: pip install --upgrade fastmcp                      │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+[12/20/26 17:10:05] INFO     Starting MCP server                transport.py:255
+                             'netcorp-inventory' with transport                 
+                             'stdio'                                            
+╭──────────────────────────── 🔧 MCP Tool Started ─────────────────────────────╮
+│                                                                              │
+│  MCP Tool Started                                                            │
+│  Name: check_lifecycle                                                       │
+│  Server: python -m netcorp_mcp.server                                        │
+│  Tool Args: {'hostnames': ['lviv-core-sw01', 'lviv-acc-sw01',                │
+│  'lviv-acc-sw02', 'lviv-acc-sw03'], 'as_of': '2026-12-20'}                   │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+╭────────────────────────────── ✅ MCP Connected ──────────────────────────────╮
+│                                                                              │
+│  MCP Connection Completed                                                    │
+│                                                                              │
+│  Server: python -m netcorp_mcp.server                                        │
+│  Transport: stdio                                                            │
+│  Duration: 539.39ms                                                          │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+WARNING:crewai.llms.base_llm:Using an approximate input token count for model 'nvidia/nemotron-3.5-super-vl-120b-a12b': assuming one token per four characters because a native token count is unavailable.
+╭────────────────────── ✅ Tool Execution Completed (#1) ──────────────────────╮
+│                                                                              │
+│  Tool Completed                                                              │
+│  Tool: python_m_netcorp_mcp_server_check_lifecycle                           │
+│  Output:                                                                     │
+│  {"status":"ok","data":{"as_of":"2026-12-20","summary":{"checked":4,"ok":2,  │
+│  "attention":2,"critical":0},"devices":[{"hostname":"lviv-core-sw01","site"  │
+│  :"LVIV-DC1","model":"EX4300-48P","status":"active","firmware":{"current":"  │
+│  21.4R3-S5","recommended":"21.4R3-S8","status":"outdated"},"warranty":{"unt  │
+│  il":"2025-01-15","status":"expired","days_left":-704},"vendor_support":{"e  │
+│  nd_of_sale":"2024-03-31","end_of_support":"2029-03-31","status":"end_of_sa  │
+│  le"},"severity":"attention","actions":["Оновити прошивку з 21.4R3-S5 до     │
+│  21.4R3-S8","Гарантія закінчилася 2025-01-15: продовжити контракт або        │
+│  замінити","Модель EX4300-48P знята з продажу: запланувати заміну до         │
+│  2029-03-31"]},{"hostname":"lviv-acc-sw01","site":"LVIV-DC1","model":"2930F  │
+│  -48G-4SFP+","status":"active","firmware":{"current":"WC.16.11.0012","recom  │
+│  mended":"WC.16.11.0021","status":"outdated"},"warranty":{"until":"2026-02-  │
+│  28","status":"expired","days_left":-295},"vendor_support":{"end_of_sale":n  │
+│  ull,"end_of_support":null,"status":"supported"},"severity":"attention","ac  │
+│  tions":["Оновити прошивку з WC.16.11.0012 до WC.16.11.0021","Гарантія       │
+│  закінчилася 2026-02-28: продовжити контракт або                             │
+│  замінити"]},{"hostname":"lviv-acc-sw02","site":"LVIV-DC1","model":"2930F-4  │
+│  8G-4SFP+","status":"active","firmware":{"current":"WC.16.11.0021","recomme  │
+│  nded":"WC.16.11.0021","status":"up_to_date"},"warranty":{"until":"2028-05-  │
+│  31","status":"active","days_left":528},"vendor_support":{"end_of_sale":nul  │
+│  l,"end_of_support":null,"status":"supported"},"severity":"ok","actions":[]  │
+│  },{"hostname":"lviv-acc-sw03","site":"LVIV-DC1","model":"2930F-48G-4SFP+",  │
+│  "status":"planned","firmware":{"current":"WC.16.11.0021","recommended":"WC  │
+│  .16.11.0021","status":"up_to_date"},"warranty":{"until":"2029-12-31","stat  │
+│  us":"active","days_left":1107},"vendor_support":{"end_of_sale":null,"end_o  │
+│  f_support":null,"status":"supported"},"severity":"ok","actions":[]}]}}      │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+WARNING:crewai.llms.base_llm:Using an approximate input token count for model 'nvidia/nemotron-3.5-super-vl-120b-a12b': assuming one token per four characters because a native token count is unavailable.
+[35m[Finalize] todos_count=0, todos_with_results=0[0m
+╭─────────────────────────── ✅ Agent Final Answer ────────────────────────────╮
+│                                                                              │
+│  Agent: Аналітик життєвого циклу обладнання                                  │
+│                                                                              │
+│  Final Answer:                                                               │
+│  ## Звіт про перевірку життєвого циклу комутаторів ЦОД Львів (LVIV-DC1)      │
+│                                                                              │
+│  **Дата перевірки:** 2026-12-20                                              │
+│  **Загальна кількість пристроїв:** 4                                         │
+│  **Статус:** 2 пристрої в стані «ok», 2 пристрої потребують уваги            │
+│  («attention»), критичних пристроїв немає.                                   │
+│                                                                              │
+│  ---                                                                         │
+│                                                                              │
+│  ### 1. lviv-core-sw01 — Juniper EX4300-48P                                  │
+│                                                                              │
+│  | Параметр | Значення |                                                     │
+│  |----------|----------|                                                     │
+│  | Модель | EX4300-48P |                                                     │
+│  | Поточна прошивка | 21.4R3-S5 |                                            │
+│  | Рекомендована (затверджена) прошивка | **21.4R3-S8** |                    │
+│  | Статус прошивки | ❌ outdated (застаріла) |                               │
+│  | Гарантія | ❌ закінчилася 2025-01-15 (минуло 704 дні) |                   │
+│  | End-of-Sale | 2024-03-31 (знято з продажу) |                              │
+│  | End-of-Support | 2029-03-31 |                                             │
+│  | Severity | attention |                                                    │
+│                                                                              │
+│  **Рекомендовані дії:**                                                      │
+│  - Оновити прошивку з 21.4R3-S5 до **21.4R3-S8**.                            │
+│  - Гарантія закінчилася — продовжити контракт обслуговування або             │
+│  запланувати заміну пристрою.                                                │
+│  - Модель EX4300-48P знята з продажу (End-of-Sale 2024-03-31); заміну слід   │
+│  запланувати до 2029-03-31 (End-of-Support).                                 │
+│                                                                              │
+│  ---                                                                         │
+│                                                                              │
+│  ### 2. lviv-acc-sw01 — HPE Aruba 2930F-48G-4SFP+                            │
+│                                                                              │
+│  | Параметр | Значення |                                                     │
+│  |----------|----------|                                                     │
+│  | Модель | 2930F-48G-4SFP+ |                                                │
+│  | Поточна прошивка | WC.16.11.0012 |                                        │
+│  | Рекомендована (затверджена) прошивка | **WC.16.11.0021** |                │
+│  | Статус прошивки | ❌ outdated (застаріла) |                               │
+│  | Гарантія | ❌ закінчилася 2026-02-28 (минуло 295 днів) |                  │
+│  | End-of-Sale | не зазначено (пристрій підтримується) |                     │
+│  | End-of-Support | не зазначено (пристрій підтримується) |                  │
+│  | Severity | attention |                                                    │
+│                                                                              │
+│  **Рекомендовані дії:**                                                      │
+│  - Оновити прошивку з WC.16.11.0012 до **WC.16.11.0021**.                    │
+│  - Гарантія закінчилася — продовжити контракт обслуговування або замінити    │
+│  пристрій.                                                                   │
+│                                                                              │
+│  ---                                                                         │
+│                                                                              │
+│  ### 3. lviv-acc-sw02 — HPE Aruba 2930F-48G-4SFP+                            │
+│                                                                              │
+│  | Параметр | Значення |                                                     │
+│  |----------|----------|                                                     │
+│  | Модель | 2930F-48G-4SFP+ |                                                │
+│  | Поточна прошивка | WC.16.11.0021 |                                        │
+│  | Рекомендована (затверджена) прошивка | **WC.16.11.0021** |                │
+│  | Статус прошивки | ✅ up_to_date (актуальна) |                             │
+│  | Гарантія | ✅ активна до 2028-05-31 (залишилось 528 днів) |               │
+│  | End-of-Sale | не зазначено (пристрій підтримується) |                     │
+│  | End-of-Support | не зазначено (пристрій підтримується) |                  │
+│  | Severity | ok |                                                           │
+│                                                                              │
+│  **Рекомендовані дії:** Дії не потрібні. Пристрій в актуальному стані.       │
+│                                                                              │
+│  ---                                                                         │
+│                                                                              │
+│  ### 4. lviv-acc-sw03 — HPE Aruba 2930F-48G-4SFP+ (планове введення)         │
+│                                                                              │
+│  | Параметр | Значення |                                                     │
+│  |----------|----------|                                                     │
+│  | Модель | 2930F-48G-4SFP+ |                                                │
+│  | Поточна прошивка | WC.16.11.0021 |                                        │
+│  | Рекомендована (затверджена) прошивка | **WC.16.11.0021** |                │
+│  | Статус прошивки | ✅ up_to_date (актуальна) |                             │
+│  | Гарантія | ✅ активна до 2029-12-31 (залишилось 1107 днів) |              │
+│  | End-of-Sale | не зазначено (пристрій підтримується) |                     │
+│  | End-of-Support | не зазначено (пристрій підтримується) |                  │
+│  | Severity | ok |                                                           │
+│                                                                              │
+│  **Рекомендовані дії:** Дії не потрібні. Пристрій готовий до введення в      │
+│  експлуатацію.                                                               │
+│                                                                              │
+│  ---                                                                         │
+│                                                                              │
+│  ### Підсумок                                                                │
+│                                                                              │
+│  - **lviv-core-sw01** — найвищий пріоритет: прошивка застаріла (21.4R3-S5 →  │
+│  рекомендовано **21.4R3-S8**), гарантія прострочена, модель знята з продажу  │
+│  (End-of-Sale 2024-03-31, End-of-Support 2029-03-31).                        │
+│  - **lviv-acc-sw01** — прошивка застаріла (WC.16.11.0012 → рекомендовано     │
+│  **WC.16.11.0021**), гарантія прострочена.                                   │
+│  - **lviv-acc-sw02** і **lviv-acc-sw03** — прошивка актуальна, гарантія      │
+│  дійсна, дій не вимагається.                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+WARNING:crewai.llms.base_llm:Using an approximate input token count for model 'nvidia/nemotron-3.5-super-vl-120b-a12b': assuming one token per four characters because a native token count is unavailable.
+╭────────────────────── ✅ Tool Execution Completed (#2) ──────────────────────╮
+│                                                                              │
+│  Tool Completed                                                              │
+│  Tool: delegate_work_to_coworker                                             │
+│  Output: ## Звіт про перевірку життєвого циклу комутаторів ЦОД Львів         │
+│  (LVIV-DC1)                                                                  │
+│                                                                              │
+│  **Дата перевірки:** 2026-12-20                                              │
+│  **Загальна кількість пристроїв:** 4                                         │
+│  **Статус:** 2 пристрої в стані «ok», 2 пристрої потребують уваги            │
+│  («attention»), критичних пристроїв немає.                                   │
+│                                                                              │
+│  ---                                                                         │
+│                                                                              │
+│  ### 1. lviv-core-sw01 — Juniper EX4300-48P                                  │
+│                                                                              │
+│  | Параметр | Значення |                                                     │
+│  |----------|----------|                                                     │
+│  | Модель | EX4300-48P |                                                     │
+│  | Поточна прошивка | 21.4R3-S5 |                                            │
+│  | Рекомендована (затверджена) прошивка | **21.4R3-S8** |                    │
+│  | Статус прошивки | ❌ outdated (застаріла) |                               │
+│  | Гарантія | ❌ закінчилася 2025-01-15 (минуло 704 дні) |                   │
+│  | End-of-Sale | 2024-03-31 (знято з продажу) |                              │
+│  | End-of-Support | 2029-03-31 |                                             │
+│  | Severity | attention |                                                    │
+│                                                                              │
+│  **Рекомендовані дії:**                                                      │
+│  - Оновити прошивку з 21.4R3-S5 до **21.4R3-S8**.                            │
+│  - Гарантія закінчилася — продовжити контракт обслуговування або             │
+│  запланувати заміну пристрою.                                                │
+│  - Модель EX4300-48P знята з продажу (End-of-Sale 2024-03-31); заміну слід   │
+│  запланувати до 2029-03-31 (End-of-Support).                                 │
+│                                                                              │
+│  ---                                                                         │
+│                                                                              │
+│  ### 2. lviv-acc-sw01 — HPE Aruba 2930F-48G-4SFP+                            │
+│                                                                              │
+│  | Параметр | Значення |                                                     │
+│  |----------|----------|                                                     │
+│  | Модель | 2930F-48G-4SFP+ |                                                │
+│  | Поточна прошивка | WC.16.11.0012 |                                        │
+│  | Рекомендована (затверджена) прошивка | **WC.16.11.0021** |                │
+│  | Статус прошивки | ❌ outdated (застаріла) |                               │
+│  | Гарантія | ❌ закінчилася 2026-02-28 (минуло 295 днів) |                  │
+│  | End-of-Sale | не зазначено (пристрій підтримується) |                     │
+│  | End-of-Support | не зазначено (пристрій підтримується) |                  │
+│  | Severity | attention |                                                    │
+│                                                                              │
+│  **Рекомендовані дії:**                                                      │
+│  - Оновити прошивку з WC.16.11.0012 до **WC.16.11.0021**.                    │
+│  - Гарантія закінчилася — продовжити контракт обслуговування або замінити    │
+│  пристрій.                                                                   │
+│                                                                              │
+│  ---                                                                         │
+│                                                                              │
+│  ### 3. lviv-acc-sw02 — HPE Aruba 2930F-48G-4SFP+                            │
+│                                                                              │
+│  | Параметр | Значення |                                                     │
+│  |----------|----------|                                                     │
+│  | Модель | 2930F-48G-4SFP+ |                                                │
+│  | Поточна прошивка | WC.16.11.0021 |                                        │
+│  | Рекомендована (затверджена) прошивка | **WC.16.11.0021** |                │
+│  | Статус прошивки | ✅ up_to_date (актуальна) |                             │
+│  | Гарантія | ✅ активна до 2028-05-31 (залишилось 528 днів) |               │
+│  | End-of-Sale | не зазначено (пристрій підтримується) |                     │
+│  | End-of-Support | не зазначено (пристрій підтримується) |                  │
+│  | Severity | ok |                                                           │
+│                                                                              │
+│  **Рекомендовані дії:** Дії не потрібні. Пристрій в актуальному стані.       │
+│                                                                              │
+│  ---                                                                         │
+│                                                                              │
+│  ### 4. lviv-acc-sw03 — HPE Aruba 2930F-48G-4SFP+ (планове введення)         │
+│                                                                              │
+│  | Параметр | Значення |                                                     │
+│  |----------|----------|                                                     │
+│  | Модель | 2930F-48G-4SFP+ |                                                │
+│  | Поточна прошивка | WC.16.11.0021 |                                        │
+│  | Рекомендована (затверджена) прошивка | **WC.16.11.0021** |                │
+│  | Статус прошивки | ✅ up_to_date (актуальна) |                             │
+│  | Гарантія | ✅ активна до 2029-12-31 (залишилось 1107 днів) |              │
+│  | End-of-Sale | не зазначено (пристрій підтримується) |                     │
+│  | End-of-Support | не зазначено (пристрій підтримується) |                  │
+│  | Severity | ok |                                                           │
+│                                                                              │
+│  **Рекомендовані дії:** Дії не потрібні. Пристрій готовий до введення в      │
+│  експлуатацію.                                                               │
+│                                                                              │
+│  ---                                                                         │
+│                                                                              │
+│  ### Підсумок                                                                │
+│                                                                              │
+│  - **lviv-core-sw01** — найвищий пріоритет: прошивка застаріла (21.4R3-S5 →  │
+│  рекомендовано **21.4R3-S8**), гарантія прострочена, модель знята з продажу  │
+│  (End-of-Sale 2024-03-31, End-of-Support 2029-03-31).                        │
+│  - **lviv-acc-sw01** — прошивка застаріла (WC.16.11.0012 → рекомендовано     │
+│  **WC.16.11.0021**), гарантія прострочена.                                   │
+│  - **lviv-acc-sw02** і **lviv-acc-sw03** — прошивка актуальна, гарантія      │
+│  дійсна, дій не вимагається.                                                 │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+WARNING:crewai.llms.base_llm:Using an approximate input token count for model 'nvidia/nemotron-3.5-super-vl-120b-a12b': assuming one token per four characters because a native token count is unavailable.
+╭─────────────────────── 🔧 Tool Execution Started (#3) ───────────────────────╮
+│                                                                              │
+│  Tool: delegate_work_to_coworker                                             │
+│  Args: {'task': 'Заплануй оновлення прошивки для пристрою lviv-core-sw01 до  │
+│  затвердженої версії 21.4R3-S8 на найближче дозволене вікно обслуговування.  │
+│  Потрібно створити заявку на зміну (change request) та на...                 │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+╭────────────────────────────── 🤖 Agent Started ──────────────────────────────╮
+│                                                                              │
+│  Agent: Інженер з управління змінами                                         │
+│                                                                              │
+│  Task: Заплануй оновлення прошивки для пристрою lviv-core-sw01 до            │
+│  затвердженої версії 21.4R3-S8 на найближче дозволене вікно обслуговування.  │
+│  Потрібно створити заявку на зміну (change request) та надати її номер або   │
+│  причину, чому заявку не можна створити.                                     │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+WARNING:crewai.llms.base_llm:Using an approximate input token count for model 'nvidia/nemotron-3.5-super-vl-120b-a12b': assuming one token per four characters because a native token count is unavailable.
+╭─────────────────────── 🔧 Tool Execution Started (#5) ───────────────────────╮
+│                                                                              │
+│  Tool: python_m_netcorp_mcp_server_get_device_details                        │
+│  Args: {'hostname': 'lviv-core-sw01'}                                        │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+╭───────────────────────────── 🔌 MCP Connection ──────────────────────────────╮
+│                                                                              │
+│  MCP Connection Started                                                      │
+│                                                                              │
+│  Transport: stdio                                                            │
+│  Timeout: 30s                                                                │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+
+╭──────────────────────────────────────────────────────────────────────────────╮
+│                                                                              │
+│                                                                              │
+│                         ▄▀▀ ▄▀█ █▀▀ ▀█▀ █▀▄▀█ █▀▀ █▀█                        │
+│                         █▀  █▀█ ▄▄█  █  █ ▀ █ █▄▄ █▀▀                        │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                FastMCP 3.4.16                                │
+│                            https://gofastmcp.com                             │
+│                                                                              │
+│                  🖥  Server:      netcorp-inventory, 3.4.16                   │
+│                  🚀 Deploy free: https://horizon.prefect.io                  │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│                         🎉 Update available: 4.2.10                          │
+│                      Run: pip install --upgrade fastmcp                      │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+[12/20/26 17:10:45] INFO     Starting MCP server                transport.py:255
+                             'netcorp-inventory' with transport                 
+                             'stdio'                                            
+╭────────────────────────────── ✅ MCP Connected ──────────────────────────────╮
+│                                                                              │
+│  MCP Connection Completed                                                    │
+│                                                                              │
+│  Server: python -m netcorp_mcp.server                                        │
+│  Transport: stdio                                                            │
+│  Duration: 544.75ms                                                          │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+╭──────────────────────────── 🔧 MCP Tool Started ─────────────────────────────╮
+│                                                                              │
+│  MCP Tool Started                                                            │
+│  Name: get_device_details                                                    │
+│  Server: python -m netcorp_mcp.server                                        │
+│  Tool Args: {'hostname': 'lviv-core-sw01'}                                   │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+WARNING:crewai.llms.base_llm:Using an approximate input token count for model 'nvidia/nemotron-3.5-super-vl-120b-a12b': assuming one token per four characters because a native token count is unavailable.
+╭────────────────────── ✅ Tool Execution Completed (#5) ──────────────────────╮
+│                                                                              │
+│  Tool Completed                                                              │
+│  Tool: python_m_netcorp_mcp_server_get_device_details                        │
+│  Output:                                                                     │
+│  {"status":"ok","data":{"hostname":"lviv-core-sw01","device_type":"switch",  │
+│  "role":"core","vendor":"Juniper","model":"EX4300-48P","serial":"PE3719AF00  │
+│  42","site":"LVIV-DC1","rack":"A02","mgmt_ip":"10.20.0.21","status":"active  │
+│  ","firmware":"21.4R3-S5","installed_on":"2019-11-05","warranty_until":"202  │
+│  5-01-15","site_name":"ЦОД Львів","maintenance_window":"вівторок, четвер     │
+│  01:00–05:00","change_freeze":{"from":"12-22","to":"01-09"},"next_allowed_w  │
+│  indow":"2027-01-12 01:00","on_call_contact":{"name":"Тарас                  │
+│  Мельник","role":"черговий мережевий інженер ЦОД Львів","phone":"+380 50     │
+│  765 43                                                                      │
+│  21","email":"taras.melnyk@netcorp.example"},"neighbors":[{"local_port":"xe  │
+│  -0/2/0","remote_host":"lviv-fw01","remote_port":"port9"},{"local_port":"ge  │
+│  -0/0/46","remote_host":"lviv-acc-sw01","remote_port":"49"},{"local_port":"  │
+│  ge-0/0/47","remote_host":"lviv-acc-sw02","remote_port":"49"}]}}             │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+WARNING:crewai.llms.base_llm:Using an approximate input token count for model 'nvidia/nemotron-3.5-super-vl-120b-a12b': assuming one token per four characters because a native token count is unavailable.
+[93mError in pre_tool_call hook: 'CrewStructuredTool' object has no attribute 'run'[0m
+╭─────────────────────── 🔧 Tool Execution Started (#1) ───────────────────────╮
+│                                                                              │
+│  Tool: python_m_netcorp_mcp_server_schedule_firmware_upgrade                 │
+│  Args: {'hostname': 'lviv-core-sw01', 'target_version': '21.4R3-S8',         │
+│  'window_start': '2027-01-12 01:00', 'reason': 'Оновлення прошивки           │
+│  lviv-core-sw01 з 21.4R3-S5 на затверджену 21.4R3-S8 у найближче             │
+│  дозволен...                                                                 │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+╭───────────────────────────── 🔌 MCP Connection ──────────────────────────────╮
+│                                                                              │
+│  MCP Connection Started                                                      │
+│                                                                              │
+│  Transport: stdio                                                            │
+│  Timeout: 30s                                                                │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+
+╭──────────────────────────────────────────────────────────────────────────────╮
+│                                                                              │
+│                                                                              │
+│                         ▄▀▀ ▄▀█ █▀▀ ▀█▀ █▀▄▀█ █▀▀ █▀█                        │
+│                         █▀  █▀█ ▄▄█  █  █ ▀ █ █▄▄ █▀▀                        │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                FastMCP 3.4.16                                │
+│                            https://gofastmcp.com                             │
+│                                                                              │
+│                  🖥  Server:      netcorp-inventory, 3.4.16                   │
+│                  🚀 Deploy free: https://horizon.prefect.io                  │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│                         🎉 Update available: 4.2.10                          │
+│                      Run: pip install --upgrade fastmcp                      │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+[12/20/26 17:11:06] INFO     Starting MCP server                transport.py:255
+                             'netcorp-inventory' with transport                 
+                             'stdio'                                            
+╭────────────────────────────── ✅ MCP Connected ──────────────────────────────╮
+│                                                                              │
+│  MCP Connection Completed                                                    │
+│                                                                              │
+│  Server: python -m netcorp_mcp.server                                        │
+│  Transport: stdio                                                            │
+│  Duration: 539.94ms                                                          │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+╭──────────────────────────── 🔧 MCP Tool Started ─────────────────────────────╮
+│                                                                              │
+│  MCP Tool Started                                                            │
+│  Name: schedule_firmware_upgrade                                             │
+│  Server: python -m netcorp_mcp.server                                        │
+│  Tool Args: {'hostname': 'lviv-core-sw01', 'target_version': '21.4R3-S8',    │
+│  'window_start': '2027-01-12 01:00', 'reason': 'Оновлення прошивки           │
+│  lviv-core-sw01 з 21.4R3-S5 на затверджену 21.4R3-S8 у найближче дозволене   │
+│  вікно обслуговування після закінчення мораторію на зміни.', 'dry_run':      │
+│  False}                                                                      │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+WARNING:crewai.llms.base_llm:Using an approximate input token count for model 'nvidia/nemotron-3.5-super-vl-120b-a12b': assuming one token per four characters because a native token count is unavailable.
+╭────────────────────── ✅ Tool Execution Completed (#1) ──────────────────────╮
+│                                                                              │
+│  Tool Completed                                                              │
+│  Tool: python_m_netcorp_mcp_server_schedule_firmware_upgrade                 │
+│  Output:                                                                     │
+│  {"status":"ok","data":{"change_request":{"id":"CHG-2026-0001","type":"firm  │
+│  ware_upgrade","hostname":"lviv-core-sw01","site":"LVIV-DC1","from_version"  │
+│  :"21.4R3-S5","to_version":"21.4R3-S8","window_start":"2027-01-12            │
+│  01:00","reason":"Оновлення прошивки lviv-core-sw01 з 21.4R3-S5 на           │
+│  затверджену 21.4R3-S8 у найближче дозволене вікно обслуговування після      │
+│  закінчення мораторію на                                                     │
+│  зміни.","status":"scheduled","created_at":"2026-12-20                       │
+│  12:00"},"message":"Оновлення lviv-core-sw01 21.4R3-S5 → 21.4R3-S8           │
+│  заплановано на 2027-01-12 01:00 (вівторок), заявка CHG-2026-0001"}}         │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+WARNING:crewai.llms.base_llm:Using an approximate input token count for model 'nvidia/nemotron-3.5-super-vl-120b-a12b': assuming one token per four characters because a native token count is unavailable.
+[35m[Finalize] todos_count=0, todos_with_results=0[0m
+╭─────────────────────────── ✅ Agent Final Answer ────────────────────────────╮
+│                                                                              │
+│  Agent: Інженер з управління змінами                                         │
+│                                                                              │
+│  Final Answer:                                                               │
+│  Звіт про виконання:                                                         │
+│                                                                              │
+│  **Що зроблено:**                                                            │
+│  Перевірено картку пристрою `lviv-core-sw01` та створено заявку на           │
+│  оновлення прошивки.                                                         │
+│                                                                              │
+│  **Ключові факти:**                                                          │
+│  - **Пристрій:** lviv-core-sw01 (Juniper EX4300-48P, серійний номер          │
+│  PE3719AF0042, IP керування 10.20.0.21, сайт LVIV-DC1)                       │
+│  - **Поточна прошивка:** 21.4R3-S5                                           │
+│  - **Цільова прошивка:** 21.4R3-S8 (затверджена версія)                      │
+│  - **Найближче дозволене вікно:** 2027-01-12 01:00 (вівторок, у межах вікна  │
+│  обслуговування вів/чт 01:00–05:00)                                          │
+│  - **Причина затримки:** діє мораторій на зміни з 22 грудня 2026 по 9 січня  │
+│  2027, тому оновлення планується лише після його закінчення                  │
+│  - **Номер заявки:** CHG-2026-0001                                           │
+│  - **Статус заявки:** scheduled                                              │
+│  - **Дата створення:** 2026-12-20 12:00                                      │
+│  - **Черговий інженер майданчика:** Тарас Мельник (+380 50 765 43 21,        │
+│  taras.melnyk@netcorp.example)                                               │
+│                                                                              │
+│  Заявка CHG-2026-0001 успішно створена та запланована на 12 січня 2027 о     │
+│  01:00. Оновлення буде виконано лише після підтвердження людиною (HITL).     │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+WARNING:crewai.llms.base_llm:Using an approximate input token count for model 'nvidia/nemotron-3.5-super-vl-120b-a12b': assuming one token per four characters because a native token count is unavailable.
+╭────────────────────── ✅ Tool Execution Completed (#3) ──────────────────────╮
+│                                                                              │
+│  Tool Completed                                                              │
+│  Tool: delegate_work_to_coworker                                             │
+│  Output: Звіт про виконання:                                                 │
+│                                                                              │
+│  **Що зроблено:**                                                            │
+│  Перевірено картку пристрою `lviv-core-sw01` та створено заявку на           │
+│  оновлення прошивки.                                                         │
+│                                                                              │
+│  **Ключові факти:**                                                          │
+│  - **Пристрій:** lviv-core-sw01 (Juniper EX4300-48P, серійний номер          │
+│  PE3719AF0042, IP керування 10.20.0.21, сайт LVIV-DC1)                       │
+│  - **Поточна прошивка:** 21.4R3-S5                                           │
+│  - **Цільова прошивка:** 21.4R3-S8 (затверджена версія)                      │
+│  - **Найближче дозволене вікно:** 2027-01-12 01:00 (вівторок, у межах вікна  │
+│  обслуговування вів/чт 01:00–05:00)                                          │
+│  - **Причина затримки:** діє мораторій на зміни з 22 грудня 2026 по 9 січня  │
+│  2027, тому оновлення планується лише після його закінчення                  │
+│  - **Номер заявки:** CHG-2026-0001                                           │
+│  - **Статус заявки:** scheduled                                              │
+│  - **Дата створення:** 2026-12-20 12:00                                      │
+│  - **Черговий інженер майданчика:** Тарас Мельник (+380 50 765 43 21,        │
+│  taras.melnyk@netcorp.example)                                               │
+│                                                                              │
+│  Заявка CHG-2026-0001 успішно створена та запланована на 12 січня 2027 о     │
+│  01:00. Оновлення буде виконано лише після підтвердження людиною (HITL).     │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+WARNING:crewai.llms.base_llm:Using an approximate input token count for model 'nvidia/nemotron-3.5-super-vl-120b-a12b': assuming one token per four characters because a native token count is unavailable.
+[35m[Finalize] todos_count=0, todos_with_results=0[0m
+╭─────────────────────────── ✅ Agent Final Answer ────────────────────────────╮
+│                                                                              │
+│  Agent: Supervisor мультиагентної системи NetCorp                            │
+│                                                                              │
+│  Final Answer:                                                               │
+│  ## Звіт про перевірку життєвого циклу комутаторів ЦОД Львів та планування   │
+│  оновлення                                                                   │
+│                                                                              │
+│  ### Перелік пристроїв і стан прошивки                                       │
+│                                                                              │
+│  | Hostname | Модель | IP керування | Поточна прошивка | Рекомендована       │
+│  прошивка | Статус прошивки | Гарантія | End-of-Sale | End-of-Support |      │
+│  |----------|--------|--------------|------------------|-------------------  │
+│  -----|-----------------|----------|-------------|----------------|          │
+│  | lviv-core-sw01 | Juniper EX4300-48P | 10.20.0.21 | 21.4R3-S5 | 21.4R3-S8  │
+│  | ❌ застаріла | закінчилася 2025-01-15 | 2024-03-31 | 2029-03-31 |         │
+│  | lviv-acc-sw01 | HPE Aruba 2930F-48G-4SFP+ | 10.20.0.31 | WC.16.11.0012 |  │
+│  WC.16.11.0021 | ❌ застаріла | закінчилася 2026-02-28 | не зазначено | не   │
+│  зазначено |                                                                 │
+│  | lviv-acc-sw02 | HPE Aruba 2930F-48G-4SFP+ | 10.20.0.32 | WC.16.11.0021 |  │
+│  WC.16.11.0021 | ✅ актуальна | активна до 2028-05-31 | не зазначено | не    │
+│  зазначено |                                                                 │
+│  | lviv-acc-sw03 | HPE Aruba 2930F-48G-4SFP+ | 10.20.0.33 | WC.16.11.0021 |  │
+│  WC.16.11.0021 | ✅ актуальна | активна до 2029-12-31 | не зазначено | не    │
+│  зазначено |                                                                 │
+│                                                                              │
+│  ### Черговий інженер майданчика та контакти                                 │
+│                                                                              │
+│  **Ім'я:** Тарас Мельник                                                     │
+│  **Телефон:** +380 50 765 43 21                                              │
+│  **E-mail:** taras.melnyk@netcorp.example                                    │
+│  **Роль:** черговий мережевий інженер ЦОД Львів (LVIV-DC1)                   │
+│                                                                              │
+│  ### Параметри обслуговування                                                │
+│                                                                              │
+│  - **Вікно обслуговування:** вівторок, четвер 01:00–05:00                    │
+│  - **Мораторій на зміни (change freeze):** з 22 грудня 2026 по 9 січня 2027  │
+│  - **Найближче дозволене вікно робіт:** 2027-01-12 01:00 (вівторок)          │
+│                                                                              │
+│  ### Заявка на зміну (оновлення прошивки lviv-core-sw01)                     │
+│                                                                              │
+│  - **Номер заявки:** CHG-2026-0001                                           │
+│  - **Пристрій:** lviv-core-sw01 (Juniper EX4300-48P, серійний номер          │
+│  PE3719AF0042, IP 10.20.0.21)                                                │
+│  - **Поточна прошивка:** 21.4R3-S5                                           │
+│  - **Цільова прошивка:** 21.4R3-S8 (затверджена версія)                      │
+│  - **Запланована дата виконання:** 2027-01-12 01:00                          │
+│  - **Статус заявки:** scheduled                                              │
+│  - **Дата створення:** 2026-12-20 12:00                                      │
+│  - **Причина планування на цю дату:** діє мораторій на зміни з 22 грудня     │
+│  2026 по 9 січня 2027, тому оновлення планується лише після його закінчення  │
+│  на найближче дозволене вікно                                                │
+│  - **Примітка:** оновлення буде виконано лише після підтвердження людиною    │
+│  (HITL)                                                                      │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+╭───────────────────────────── 🛡️ Guardrail Check ─────────────────────────────╮
+│                                                                              │
+│  Guardrail Evaluation Started                                                │
+│  Name: def guardrail(output: TaskOutput) -> tuple[bool, A...                 │
+│  Status: 🔄 Evaluating                                                       │
+│  Attempt: 1                                                                  │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+╭──────────────────────────── 🛡️ Guardrail Success ────────────────────────────╮
+│                                                                              │
+│  Guardrail Passed                                                            │
+│  Name: Validation Successful                                                 │
+│  Status: ✅ Validated                                                        │
+│  Attempts: 1                                                                 │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+╭───────────────────────────── 📋 Task Completion ─────────────────────────────╮
+│                                                                              │
+│  Task Completed                                                              │
+│  Name: Запит користувача: Перевір життєвий цикл усіх комутаторів ЦОД Львів,  │
+│  скажи, хто черговий інженер майданчика і як з ним зв'язатися, і заплануй    │
+│  оновлення прошивки lviv-core-sw01 до рекомендованої версії на найближче     │
+│  дозволене вікно.                                                            │
+│  Agent: Supervisor мультиагентної системи NetCorp                            │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+╭────────────────────────────── Crew Completion ───────────────────────────────╮
+│                                                                              │
+│  Crew Execution Completed                                                    │
+│  Name: crew                                                                  │
+│  ID: dfe31709-6176-42d0-90a6-731496a689b7                                    │
+│  Final Output: ## Звіт про перевірку життєвого циклу комутаторів ЦОД Львів   │
+│  та планування оновлення                                                     │
+│                                                                              │
+│  ### Перелік пристроїв і стан прошивки                                       │
+│                                                                              │
+│  | Hostname | Модель | IP керування | Поточна прошивка | Рекомендована       │
+│  прошивка | Статус прошивки | Гарантія | End-of-Sale | End-of-Support |      │
+│  |----------|--------|--------------|------------------|-------------------  │
+│  -----|-----------------|----------|-------------|----------------|          │
+│  | lviv-core-sw01 | Juniper EX4300-48P | 10.20.0.21 | 21.4R3-S5 | 21.4R3-S8  │
+│  | ❌ застаріла | закінчилася 2025-01-15 | 2024-03-31 | 2029-03-31 |         │
+│  | lviv-acc-sw01 | HPE Aruba 2930F-48G-4SFP+ | 10.20.0.31 | WC.16.11.0012 |  │
+│  WC.16.11.0021 | ❌ застаріла | закінчилася 2026-02-28 | не зазначено | не   │
+│  зазначено |                                                                 │
+│  | lviv-acc-sw02 | HPE Aruba 2930F-48G-4SFP+ | 10.20.0.32 | WC.16.11.0021 |  │
+│  WC.16.11.0021 | ✅ актуальна | активна до 2028-05-31 | не зазначено | не    │
+│  зазначено |                                                                 │
+│  | lviv-acc-sw03 | HPE Aruba 2930F-48G-4SFP+ | 10.20.0.33 | WC.16.11.0021 |  │
+│  WC.16.11.0021 | ✅ актуальна | активна до 2029-12-31 | не зазначено | не    │
+│  зазначено |                                                                 │
+│                                                                              │
+│  ### Черговий інженер майданчика та контакти                                 │
+│                                                                              │
+│  **Ім'я:** [PERSON]                                                          │
+│  **Телефон:** [PHONE]                                                        │
+│  **E-mail:** [EMAIL]                                                         │
+│  **Роль:** черговий мережевий інженер ЦОД Львів (LVIV-DC1)                   │
+│                                                                              │
+│  ### Параметри обслуговування                                                │
+│                                                                              │
+│  - **Вікно обслуговування:** вівторок, четвер 01:00–05:00                    │
+│  - **Мораторій на зміни (change freeze):** з 22 грудня 2026 по 9 січня 2027  │
+│  - **Найближче дозволене вікно робіт:** 2027-01-12 01:00 (вівторок)          │
+│                                                                              │
+│  ### Заявка на зміну (оновлення прошивки lviv-core-sw01)                     │
+│                                                                              │
+│  - **Номер заявки:** CHG-2026-0001                                           │
+│  - **Пристрій:** lviv-core-sw01 (Juniper EX4300-48P, серійний номер          │
+│  PE3719AF0042, IP 10.20.0.21)                                                │
+│  - **Поточна прошивка:** 21.4R3-S5                                           │
+│  - **Цільова прошивка:** 21.4R3-S8 (затверджена версія)                      │
+│  - **Запланована дата виконання:** 2027-01-12 01:00                          │
+│  - **Статус заявки:** scheduled                                              │
+│  - **Дата створення:** 2026-12-20 12:00                                      │
+│  - **Причина планування на цю дату:** діє мораторій на зміни з 22 грудня     │
+│  2026 по 9 січня 2027, тому оновлення планується лише після його закінчення  │
+│  на найближче дозволене вікно                                                │
+│  - **Примітка:** оновлення буде виконано лише після підтвердження людиною    │
+│  (HITL)                                                                      │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+=== Відповідь ===
+## Звіт про перевірку життєвого циклу комутаторів ЦОД Львів та планування оновлення
+
+### Перелік пристроїв і стан прошивки
+
+| Hostname | Модель | IP керування | Поточна прошивка | Рекомендована прошивка | Статус прошивки | Гарантія | End-of-Sale | End-of-Support |
+|----------|--------|--------------|------------------|------------------------|-----------------|----------|-------------|----------------|
+| lviv-core-sw01 | Juniper EX4300-48P | 10.20.0.21 | 21.4R3-S5 | 21.4R3-S8 | ❌ застаріла | закінчилася 2025-01-15 | 2024-03-31 | 2029-03-31 |
+| lviv-acc-sw01 | HPE Aruba 2930F-48G-4SFP+ | 10.20.0.31 | WC.16.11.0012 | WC.16.11.0021 | ❌ застаріла | закінчилася 2026-02-28 | не зазначено | не зазначено |
+| lviv-acc-sw02 | HPE Aruba 2930F-48G-4SFP+ | 10.20.0.32 | WC.16.11.0021 | WC.16.11.0021 | ✅ актуальна | активна до 2028-05-31 | не зазначено | не зазначено |
+| lviv-acc-sw03 | HPE Aruba 2930F-48G-4SFP+ | 10.20.0.33 | WC.16.11.0021 | WC.16.11.0021 | ✅ актуальна | активна до 2029-12-31 | не зазначено | не зазначено |
+
+### Черговий інженер майданчика та контакти
+
+**Ім'я:** [PERSON]  
+**Телефон:** [PHONE]  
+**E-mail:** [EMAIL]  
+**Роль:** черговий мережевий інженер ЦОД Львів (LVIV-DC1)
+
+### Параметри обслуговування
+
+- **Вікно обслуговування:** вівторок, четвер 01:00–05:00
+- **Мораторій на зміни (change freeze):** з 22 грудня 2026 по 9 січня 2027
+- **Найближче дозволене вікно робіт:** 2027-01-12 01:00 (вівторок)
+
+### Заявка на зміну (оновлення прошивки lviv-core-sw01)
+
+- **Номер заявки:** CHG-2026-0001
+- **Пристрій:** lviv-core-sw01 (Juniper EX4300-48P, серійний номер PE3719AF0042, IP 10.20.0.21)
+- **Поточна прошивка:** 21.4R3-S5
+- **Цільова прошивка:** 21.4R3-S8 (затверджена версія)
+- **Запланована дата виконання:** 2027-01-12 01:00
+- **Статус заявки:** scheduled
+- **Дата створення:** 2026-12-20 12:00
+- **Причина планування на цю дату:** діє мораторій на зміни з 22 грудня 2026 по 9 січня 2027, тому оновлення планується лише після його закінчення на найближче дозволене вікно
+- **Примітка:** оновлення буде виконано лише після підтвердження людиною (HITL)
+
+=== Метрики ===
+{
+  "framework": "crewai",
+  "query": "Перевір життєвий цикл усіх комутаторів ЦОД Львів, скажи, хто черговий інженер майданчика і як з ним зв'язатися, і заплануй оновлення прошивки lviv-core-sw01 до рекомендованої версії на найближче дозволене вікно.",
+  "blocked": false,
+  "guard_events": [
+    {
+      "guard": "input",
+      "score": 0.5,
+      "matches": [
+        "mass_destructive"
+      ],
+      "blocked": false
+    },
+    {
+      "guard": "output_pii",
+      "redacted": {
+        "EMAIL": 1,
+        "PHONE": 1,
+        "PERSON": 1
+      }
+    }
+  ],
+  "seconds": 156.7,
+  "llm_calls": 48,
+  "input_tokens": 136444,
+  "output_tokens": 43692,
+  "total_tokens": 180136
+}
+╭─────────────────────────────── Tracing Status ───────────────────────────────╮
+│                                                                              │
+│  Info: Tracing is disabled.                                                  │
+│                                                                              │
+│  To enable tracing, do any one of these:                                     │
+│  • Set tracing=True in your Crew/Flow code                                   │
+│  • Set CREWAI_TRACING_ENABLED=true in your project's .env file               │
+│  • Run: crewai traces enable                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
